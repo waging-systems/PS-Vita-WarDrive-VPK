@@ -1,0 +1,59 @@
+VITA SURVEY 0.5.1 - QUICK START
+Author: Waging Mayven — with assistance from AI.
+
+INSTALL
+Tested on PS Vita PCH-1100, firmware 3.65, with homebrew and VitaShell.
+Copy VitaSurvey-0.5.1.vpk to your Vita and install it through VitaShell.
+Enable Wi-Fi and Bluetooth in Settings. Open Vita Survey Recorder.
+
+RECORD
+Press X on Survey to start. Give GPS a clear view of the sky.
+Wi-Fi and Bluetooth Classic discovery run in alternating windows.
+Circle saves/stops; Triangle flushes and saves a diagnostic snapshot.
+L/R or D-pad Left/Right switches pages. Up/Down scrolls radio results.
+Square opens Wi-Fi/scans when idle. X on Wi-Fi reads the cache when idle.
+Select opens Bluetooth/starts inquiry when idle. Start saves and exits.
+
+API KEYS - OPTIONAL
+Use your own credentials. Plain-text files belong in:
+ux0:data/VitaSurvey/
+
+WiGLE: sign in at https://wigle.net/account and get your API Name and
+API Token. Create wigle_key.txt with two lines, replacing these placeholders:
+YOUR_API_NAME
+YOUR_API_TOKEN
+
+WDGWars: sign in at https://wdgwars.pl/ and generate a key in your profile.
+Create wdgwars_key.txt containing that 64-character hexadecimal key on
+one line, without labels or quotes.
+
+Copy the files using VitaShell FTP or USB. Placeholder examples are in
+config-examples/. Remove .example from private copies after filling them in.
+Keep your completed key files out of GitHub and screenshots.
+
+For automatic uploads, also copy config-examples/uploads.txt to the same
+Vita directory. Its settings are:
+auto_upload=on
+wdgwars=on
+wigle=on
+auto_cleanup=off
+
+Set an unused service to off. Restart the app or press X on Transfers
+to reload settings. Check that your selected services show loaded keys.
+
+UPLOAD AND STORAGE
+After saving/stopping, connect to Wi-Fi and leave the app open and idle.
+Eligible Wi-Fi CSVs upload automatically. Offline recordings stay local.
+Fresh, accurate GPS data is required for uploadable Wi-Fi observations.
+Bluetooth Classic recordings stay local in this release; BLE is unsupported.
+
+Sessions live in ux0:data/VitaSurvey/sessions/.
+Progressive saving reduces loss after interruption; the unfinished tail
+may still be lost. Wi-Fi checkpoint recovery runs when the app is reopened.
+
+Cleanup is OFF in the supplied settings. See README.md before enabling it:
+it requires verified processing by BOTH upload services, keeps receipts,
+and retains the separate Bluetooth recording.
+
+This release includes no personal keys, logs, recordings, or GPS tracks.
+See README.md for full setup, limitations, and third-party license details.

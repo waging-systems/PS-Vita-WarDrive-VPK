@@ -1,0 +1,4 @@
+auto_upload=on
+wdgwars=on
+wigle=on
+auto_cleanup=off
